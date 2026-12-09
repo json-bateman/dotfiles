@@ -22,6 +22,7 @@
     unstable.gotools # goimports and other golang.org/x/tools commands
     unstable.tuicr # code review TUI; not in the stable channel
     awscli2 # `aws codeartifact` token for the work npm registry
+    uv # provides `uvx`, used to launch the aws-core MCP server
   ];
 
   programs.pyenv = {
